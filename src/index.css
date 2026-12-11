@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@theme {
+  --color-brand: #4f46e5;
+  --color-brand-dark: #4338ca;
+  --color-brand-50: #eef2ff;
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+html, body, #root { height: 100%; }
+body { @apply bg-slate-100 text-slate-800 text-sm; }
+.btn { @apply inline-flex items-center gap-1.5 rounded-md px-3 h-9 text-sm font-medium border border-slate-300 bg-white hover:bg-slate-50 whitespace-nowrap; }
+.btn-primary { @apply bg-brand text-white border-brand hover:bg-brand-dark; }
+.btn-outline-primary { @apply text-brand border-brand bg-white hover:bg-brand-50; }
+.btn-green { @apply bg-green-600 text-white border-green-600 hover:bg-green-700; }
+.input { @apply h-9 w-full rounded-md border border-slate-300 px-3 outline-none focus:border-brand bg-white; }
+.input:disabled { @apply bg-slate-100; }
+.card { @apply bg-white rounded-lg; }
+.tbl th { @apply text-left font-semibold text-slate-600 bg-slate-50 px-3 py-2 border-b border-slate-200 whitespace-nowrap; }
+.tbl td { @apply px-3 py-2 border-b border-slate-100 whitespace-nowrap; }
+.tbl tr:hover td { @apply bg-brand-50/50; }
